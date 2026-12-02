@@ -1,8 +1,7 @@
 <h1>Hi, I'm Anuhea! 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
-- Linus Log File Analysis, Automation, & SIEM Visualization
 
-  -
+  - Linus Log File Analysis, Automation, & SIEM Visualization
 <h2>📺 Cloud Projects </h2>
 
 - [AWS | Proactive Monitoring & Security Auto-Remediation for EC2 Instances](https://github.com/anuheatufaga/ProactiveMonitoring-SecurityAutoRemediation)
