@@ -1,5 +1,6 @@
 <h1>Hi, I'm Anuhea! 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
+- Linus Log File Analysis, Automation, & SIEM Visualization
 
   -
 <h2>📺 Cloud Projects </h2>
